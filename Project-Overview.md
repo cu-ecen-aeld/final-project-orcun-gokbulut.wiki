@@ -1,43 +1,40 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+Scope of this project is creating a linux character driver and ioctl for TTL 1602A LCD Display component.
 
+Purpose of the project is learning intricacies of communicating with external device in kernel without using a bus driver. Since 1602A is relatively slow device it does not need extra circuitry for interfacing and it seems to be controllable with non-realtime kernel (I hope so).
+
+Goals:
+* Using Raspbery PI GPIO pins as parallel interface and establishing duplex communications with 1602A.
+* Creating a breadboard circuit to drive 1602A component.
+* A character device that is used for printing out subset of ascii text.
+* Creating ioctl interfaces to access additional functionalities of the 1602A component.
+* Creating user space utilities for configuring kernel driver and accessing extra functionality.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+* Yocto shall be used as build system for the target hardware image.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+* Raspberry Pi 4 4gb shall be target hardware.
+* Personally bought hardware shall be used for development and testing for this project.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+* No extra open source software or middleware shall be used other than build system provided.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Brand new project source code structure shall be formed from scratch.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+N/A
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+* All source code (firmware, driver, utility programs, etc) related to this project shall be contained in a single repository.
+* URL of the repository shall be [https://github.com/cu-ecen-aeld/final-project-orcun-gokbulut](https://github.com/cu-ecen-aeld/final-project-orcun-gokbulut).
 
 ## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+* Yigit Orcun Gokbult - Sole Developper
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
