@@ -21,8 +21,11 @@ Goals of this project are listed bellow;
 * Yocto shall be used as build system for the target hardware image.
 
 # 3. Hardware Platform
-* Raspberry Pi 4 4gb shall be target hardware.
-* Personally bought hardware shall be used for development and testing for this project.
+* Raspberry Pi 4 4gb shall be target hardware for driver development and utility software.
+* 1602A LCD Display component shall be the target device that would be controlled by driver which is going to be developped.
+* Various circuit components and COTS logic level components shall be used.
+* One or more breadboards shall be used as circuit board.
+* Personally bought hardware and components shall be used for development and testing for this project.
 
 # 4. Open Source Projects Used
 * No extra open source software or middleware shall be used other than build system provided.
