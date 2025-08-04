@@ -44,4 +44,4 @@ N/A
 * Yigit Orcun Gokbult - Sole Developper
 
 # 10. Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule Page](https://github.com/users/orcun-gokbulut/projects/7)
