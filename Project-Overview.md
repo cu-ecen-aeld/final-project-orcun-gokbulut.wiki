@@ -41,7 +41,7 @@ N/A
 
 # 8. Source Code Organization
 * All source code (firmware, driver, utility programs, etc) related to this project shall be contained in a single repository.
-* URL of the repository shall be [https://github.com/cu-ecen-aeld/final-project-orcun-gokbulut](https://github.com/cu-ecen-aeld/final-project-orcun-gokbulut).
+* URL of the repository shall be [https://github.com/orcun-gokbulut/final-project-orcun-gokbulut](https://github.com/orcun-gokbulut/final-project-orcun-gokbulut).
 
 # 9. Team project members:
 * Yigit Orcun Gokbult - Sole Developer
